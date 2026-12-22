@@ -34,7 +34,7 @@ This project explores global developer technology adoption, future upskilling in
 ---
 
 ## 📈 Dashboard Preview
-![Power BI Dashboard](dashboard.png)
+![Power BI Dashboard](powerBI/dashboard.png)
 
 *(Tip: Replace `images/dashboard_preview.png` with your actual exported Power BI screenshot filename.)*
 
